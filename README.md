@@ -52,6 +52,22 @@ To browse the API documentation, click [here](https://nicks.guru/commons/commons
 This software adheres to the BDD (Behavior-Driven Development) approach. See module usage examples in Cucumber
 test [scenarios](src/test/resources/cucumber/) and [steps](src/test/java/guru/nicks/cucumber/).
 
+### Usage Examples
+
+Copy-paste-ready boilerplate for the classes of this module, one page per class (docs mirror the package structure).
+
+#### `guru.nicks.commons.cucumber`
+
+| Class | Purpose |
+|---|---|
+| [BpmnCommonSteps](docs/guru/nicks/commons/cucumber/BpmnCommonSteps.md) | Bilingual (EN/RU) Cucumber steps to deploy, start, message, and assert BPMN processes |
+
+#### `guru.nicks.commons.cucumber.world`
+
+| Class | Purpose |
+|---|---|
+| [BpmnCommonWorld](docs/guru/nicks/commons/cucumber/world/BpmnCommonWorld.md) | Scenario-scoped state (process definition key, business key, `ProcessInstance`) shared between steps |
+
 ## AI Tip
 
 Grab a 10% discount on **GLM Coding Plan**.
