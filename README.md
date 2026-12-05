@@ -58,23 +58,22 @@ Copy-paste-ready boilerplate for the classes of this module, one page per class 
 
 #### `guru.nicks.commons.cucumber`
 
-| Class | Purpose |
-|---|---|
+| Class                                                                  | Purpose                                                                               |
+|------------------------------------------------------------------------|---------------------------------------------------------------------------------------|
 | [BpmnCommonSteps](docs/guru/nicks/commons/cucumber/BpmnCommonSteps.md) | Bilingual (EN/RU) Cucumber steps to deploy, start, message, and assert BPMN processes |
 
 #### `guru.nicks.commons.cucumber.world`
 
-| Class | Purpose |
-|---|---|
+| Class                                                                        | Purpose                                                                                              |
+|------------------------------------------------------------------------------|------------------------------------------------------------------------------------------------------|
 | [BpmnCommonWorld](docs/guru/nicks/commons/cucumber/world/BpmnCommonWorld.md) | Scenario-scoped state (process definition key, business key, `ProcessInstance`) shared between steps |
 
 ## AI Tip
 
 Grab a 10% discount on **GLM Coding Plan**.
 
-🚀 Full support for 10+ top coding tools such as Claude Code, Cursor, Cline, Kilo Code, Roo Code, Sweep AI - starting at
-just $3 per month. **[Subscribe now](https://z.ai/subscribe?ic=FQFBJRY7RM)** and take advantage of the limited-time
-offer.
+🚀 Full support for 10+ top coding tools such as Claude Code, Cursor, Cline, Kilo Code, Roo Code.
+**[Subscribe now](https://z.ai/subscribe?ic=FQFBJRY7RM)** and take advantage of the limited-time offer.
 
 ![score](assets/glm47-score.png)
 
