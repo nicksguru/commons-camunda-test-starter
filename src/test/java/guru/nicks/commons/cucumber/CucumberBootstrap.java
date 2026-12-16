@@ -40,7 +40,7 @@ import org.springframework.transaction.annotation.EnableTransactionManagement;
         "app.rootPackage=guru.nicks",
 
         // disable async jobs, otherwise Camunda tests will stop at the first async boundary
-        "camunda.bpm.job-execution.enabled.false=",
+        "camunda.bpm.job-execution.enabled=false",
         "camunda.bpm.generic-properties.properties.historyTimeToLive=P1D"
 })
 @Import({CamundaBpmAutoConfiguration.class})
